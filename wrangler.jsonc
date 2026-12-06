@@ -1,0 +1,25 @@
+{
+  // Worker-এর নাম (Cloudflare-এর প্রজেক্টের নামের সাথে হুবহু মিলতে হবে)
+  "name": "meme-radar-worker",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+
+  // প্রতি মিনিটে বট নিজে চলবে (অটো-ডিলিট + ১৫ মিনিট পরপর স্ক্যান)
+  "triggers": {
+    "crons": ["* * * * *"]
+  },
+
+  // ডাটাবেস — database_id এর জায়গায় তোমার D1-এর আইডি বসাও
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "meme-radar-worker",
+      "database_id": "এখানে-তোমার-DATABASE-ID-বসাও"
+    }
+  ],
+
+  // Logs দেখার জন্য
+  "observability": {
+    "enabled": true
+  }
+}
