@@ -13,8 +13,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "meme-radar",
-      "database_id": "এখানে-তোমার-DATABASE-ID-বসাও"
+      "database_name": "meme_radar_db",
+      "database_id": "489cfce7-2e28-4f80-adde-b7274961be16"
     }
   ],
 
